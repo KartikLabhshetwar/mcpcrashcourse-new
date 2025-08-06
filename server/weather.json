@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+  
+      "weather": {
+        "command": "uv",
+        "args": [
+          "run",
+          "--with",
+          "mcp[cli]",
+          "mcp",
+          "run",
+          "D:\\mcp-basics\\mcpcrashcourse\\server\\weather.py"
+        ]
+      }
+    }
+  }
